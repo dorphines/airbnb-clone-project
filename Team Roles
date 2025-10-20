@@ -17,13 +17,12 @@ This is the name of my project on GitHub. It’s where my project files are stor
 *Docker *(Optional if used)*- Docker is used to containerize the application, ensuring that it runs consistently across different environments and simplifying deployment.
 *GraphQL *(Optional if your project uses it)*- GraphQL is an alternative API query language that allows clients to request specific data, improving performance and flexibility compared to traditional REST APIs.
 ## Database Design
-
 ### Key Entities and Relationships
 The Airbnb Clone project uses a relational database to manage users, properties, bookings, reviews, and payments. Below are the core entities and their relationships.
 
 
 1. Users- Stores information about users registered on the platform, including hosts and guests.  
-2. Properties- Contains details of all listed properties available for booking.  
+2. Properties- Contains details of all li     sted properties available for booking.  
 3. Bookings- Manages reservation details made by users for specific properties.  
 4. Reviews- Stores user feedback and ratings for properties.
 5. Payments-Tracks all payment transactions for bookings.
@@ -43,3 +42,43 @@ This feature manages payment processing for confirmed bookings. It ensures secur
 Users can search for properties based on location, price range, and availability. This improves user experience by helping guests find suitable listings quickly and efficiently.
 7. Admin Dashboard
 The admin dashboard allows site administrators to manage users, properties, bookings, and system settings. It ensures that the overall platform remains well-organized, functional, and secure.
+
+## API Security
+Security is a vital part of the Airbnb Clone project to protect user information, financial data, and system integrity. The backend implements several security measures to ensure that all API interactions are safe, controlled, and reliable.
+
+1. Authentication- implemented using secure token-based methods such as JSON Web Tokens (JWT). This ensures that only verified users can access protected routes and perform actions such as creating bookings or managing properties.  
+**Why it matters:** Authentication protects user accounts from unauthorized access and ensures that personal and financial information remains confidential.
+2. Authorization- Authorization defines what actions a user can perform based on their role (guest, host, or admin). For example, only hosts can add or edit property listings, while guests can make bookings and leave reviews.  
+**Why it matters:** It prevents users from accessing or modifying resources they do not own, ensuring proper control and data integrity within the system.
+3. Rate Limiting- restricts how many requests a single client can send within a specific period. This prevents misuse of the API, such as brute-force login attempts or denial-of-service attacks.  
+**Why it matters:** It protects the server from overload, preserves system performance, and enhances reliability for all users.
+4. Data Encryption- Sensitive information such as passwords and payment data is encrypted during storage and transmission (using HTTPS and hashing algorithms like bcrypt).  
+**Why it matters:** Encryption ensures that even if data is intercepted, it remains unreadable and secure from unauthorized parties.
+5.Input Validation and Sanitization- All data received through the API is validated and sanitized before processing. This helps prevent security threats like SQL Injection and Cross-Site Scripting (XSS).  
+**Why it matters:** It protects the database and backend logic from malicious or corrupted inputs that could compromise the system.
+6. Secure Payment Handling- Payments are processed through trusted third-party providers (e.g., Stripe or PayPal) with secure APIs and encrypted channels.  
+**Why it matters:** It safeguards financial transactions and ensures both hosts and guests can trust the payment system.
+
+## CI/CD Pipeline
+What is CI/CD?- CI/CD stands for **Continuous Integration** and **Continuous Deployment/Delivery**. It is a modern DevOps practice that automates the process of integrating code changes, testing them, and deploying them to production. This ensures that every new feature or bug fix is tested, stable, and quickly available to users.
+
+Importance of CI/CD in the Project
+-Implementing a CI/CD pipeline for the Airbnb Clone project helps maintain high code quality, reduces manual deployment errors, and speeds up development.  
+- **Continuous Integration (CI):** Automatically tests and integrates new code changes into the main branch, ensuring the application remains stable.  
+- **Continuous Deployment (CD):** Automates the release process so that updates can be delivered to production efficiently and reliably.
+
+This approach supports agile development, promotes collaboration among team members, and ensures consistent performance in all environments.
+
+---
+
+### Tools and Technologies
+The following tools can be used to build and manage the CI/CD pipeline for the Airbnb Clone:
+
+- **GitHub Actions:** Automates testing, building, and deployment workflows directly within the GitHub repository.  
+- **Docker:** Provides a consistent environment for development and deployment by containerizing the application.  
+- **Jenkins (optional):** A flexible automation server that can manage builds and deployments for larger-scale projects.  
+- **Heroku / AWS / Render:** Platforms where automated deployments can be triggered after successful tests.  
+- **Pytest / Coverage:** Tools for running automated tests and generating reports during the integration process.
+
+### Summary
+By integrating CI/CD pipelines into the Airbnb Clone project, the development process becomes faster, more reliable, and less prone to human error. Every code update is automatically tested, reviewed, and deployed — ensuring a smooth, professional development workflow.
