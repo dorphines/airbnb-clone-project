@@ -1,0 +1,45 @@
+# airbnb-clone-project
+This is the name of my project on GitHub. It’s where my project files are stored. 
+
+## Team Roles
+*Backend Developer- is responsible for building and maintaining the server-side logic of the Airbnb Clone project. This includes developing RESTful APIs, managing user authentication, integrating with databases, and ensuring the system is secure and scalable. The backend developer connects the frontend interface to the database and handles data flow between the server and client efficiently.
+*Database Administrator (DBA)- designs, implements, and maintains the database used by the Airbnb Clone. They ensure that the data is stored securely, retrieved efficiently, and backed up regularly. The DBA also optimizes queries and manages migrations as the project grows.
+*Frontend Developer- The Frontend Developer focuses on building the user interface of the Airbnb Clone. They implement responsive and interactive web pages that allow users to browse listings, book stays, and manage their profiles. The frontend developer collaborates closely with the backend team to connect APIs to the user interface.
+*Project manager coordinates the overall development process. They plan the project timeline, assign tasks, track progress, and ensure the team meets deadlines. The project manager also facilitates communication between developers and other stakeholders.
+*UI/UX Designer- creates intuitive, visually appealing, and user-friendly designs for the platform. They focus on improving the user experience by designing layouts, color schemes, and navigation structures that make the Airbnb Clone easy to use and visually consistent.
+
+##Technology Stack
+*Django- It is a high-level Python web framework used to build the backend of the Airbnb Clone. It provides built-in tools for authentication, URL routing, and database management, allowing for fast and secure development of RESTful APIs.
+*PostgreSQL- It is the relational database used to store user data, property listings, bookings, and transactions. It’s reliable, scalable, and integrates seamlessly with Django through the ORM (Object Relational Mapper).
+*RESTful API-The project uses RESTful API architecture to handle communication between the frontend and backend. It ensures smooth data exchange and allows different parts of the application to interact efficiently.
+*HTML, CSS, and JavaScript- These core web technologies are used to build and style the user interface, ensuring that the Airbnb Clone is responsive and user-friendly.
+*Git and GitHub- Git is used for version control to track changes in the project, while GitHub serves as the central repository where the team collaborates, reviews code, and manages project updates.
+*Docker *(Optional if used)*- Docker is used to containerize the application, ensuring that it runs consistently across different environments and simplifying deployment.
+*GraphQL *(Optional if your project uses it)*- GraphQL is an alternative API query language that allows clients to request specific data, improving performance and flexibility compared to traditional REST APIs.
+## Database Design
+
+### Key Entities and Relationships
+The Airbnb Clone project uses a relational database to manage users, properties, bookings, reviews, and payments. Below are the core entities and their relationships.
+
+
+1. Users- Stores information about users registered on the platform, including hosts and guests.  
+2. Properties- Contains details of all listed properties available for booking.  
+3. Bookings- Manages reservation details made by users for specific properties.  
+4. Reviews- Stores user feedback and ratings for properties.
+5. Payments-Tracks all payment transactions for bookings.
+
+   ## Feature Breakdown
+1. User Management
+This feature allows users to register, log in, and manage their profiles securely. It includes role-based access so users can either act as guests (who book properties) or hosts (who list and manage their properties). Authentication is handled securely using Django’s built-in system.
+2. Property Management
+Hosts can create, update, and delete property listings with details such as title, description, location, price, and images. This feature ensures that property data is organized and easily accessible to guests looking for accommodation.
+3. Booking System
+Guests can browse available properties and make bookings for specific dates. The system checks availability, calculates total costs, and confirms reservations, ensuring that hosts and guests have a smooth and transparent booking experience.
+4. Review and Rating System
+After completing a stay, guests can leave reviews and rate their experiences. This feature helps build trust and transparency between users, allowing future guests to make informed booking decisions.
+5. Payment Integration
+This feature manages payment processing for confirmed bookings. It ensures secure transactions and updates payment status to reflect whether a booking has been paid, pending, or failed.
+6. Search and Filtering
+Users can search for properties based on location, price range, and availability. This improves user experience by helping guests find suitable listings quickly and efficiently.
+7. Admin Dashboard
+The admin dashboard allows site administrators to manage users, properties, bookings, and system settings. It ensures that the overall platform remains well-organized, functional, and secure.
